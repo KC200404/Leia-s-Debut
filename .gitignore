@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.tmp-test/
+export/
+*.log
+.env
+.DS_Store

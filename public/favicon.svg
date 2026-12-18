@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56">
+  <rect width="64" height="56" rx="14" fill="#3A2116"/>
+  <path d="M13 11C23 9 42 9 51 11C56 12 58 16 57 22L56 32C55 38 51 41 45 42C39 43 33 43 29 43L20 51L22 42C16 41 12 38 11 33L9 22C8 16 10 12 13 11Z" fill="#FFF6DE"/>
+  <text x="32" y="35" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="900" font-style="italic" fill="#4E2A16">L!</text>
+  <g transform="translate(52 10)">
+    <path d="M0 0C-4 -6 -9 -6 -8 -1C-7 2 -3 2 0 1ZM0 0C4 -6 9 -6 8 -1C7 2 3 2 0 1Z" fill="#F8DF96" stroke="#C39C51" stroke-width="1.3" stroke-linejoin="round"/>
+    <circle cx="0" cy="0.5" r="1.9" fill="#FFF0BC" stroke="#C39C51" stroke-width="1"/>
+  </g>
+</svg>
